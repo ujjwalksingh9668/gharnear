@@ -1,0 +1,48 @@
+const rooms = [
+  {
+    id: 1,
+    title: "Sunny Room near KIIT",
+    location: "Patia, Bhubaneswar",
+    college: "KIIT University",
+    price: 8500,
+    type: "PG",
+    gender: "Girls",
+    distance: 1,
+    image: "https://picsum.photos/500/400?1",
+  },
+  {
+    id: 2,
+    title: "Modern Studio Apartment",
+    location: "Chandrasekharpur",
+    college: "Utkal University",
+    price: 12000,
+    type: "Flat",
+    gender: "Any",
+    distance: 2,
+    image: "https://picsum.photos/500/400?2",
+  },
+  {
+    id: 3,
+    title: "Budget PG near ITER",
+    location: "Khandagiri",
+    college: "ITER College",
+    price: 6000,
+    type: "PG",
+    gender: "Boys",
+    distance: 3,
+    image: "https://picsum.photos/500/400?3",
+  },
+  {
+    id: 4,
+    title: "Premium Flat near SOA",
+    location: "Jagamara",
+    college: "SOA University",
+    price: 18000,
+    type: "Flat",
+    gender: "Any",
+    distance: 1,
+    image: "https://picsum.photos/500/400?4",
+  },
+];
+
+export default rooms;
